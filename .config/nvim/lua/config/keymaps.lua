@@ -1,0 +1,19 @@
+-- Keymaps are automatically loaded on the VeryLazy event
+-- Default keymaps that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/keymaps.lua
+-- Add any additional keymaps here
+
+-- ============================================================================
+-- LazyVim Built-in Shortcuts Reference
+-- ============================================================================
+-- <Space>          Leader key (gateway to all commands)
+-- <Space><Space>   Fuzzy-find any file in current directory
+-- <Space>sg        Search all files using grep with preview
+-- <Space>e         Toggle file tree on/off
+-- <C-w>w           Hop from file tree to editor and back
+-- <S-h>            Move left between open tabs (buffers)
+-- <S-l>            Move right between open tabs
+-- <Space>bd        Close a tab
+-- <Space>bo        Close all other tabs but current
+-- <Space>gg        Launch LazyGit in floating pane
+-- <Space>uw        Toggle soft wrap
+-- ============================================================================
